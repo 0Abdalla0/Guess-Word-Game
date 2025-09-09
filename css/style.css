@@ -1,0 +1,167 @@
+*{
+    box-sizing: border-box;
+}
+:root{
+    --primary-color: #f44336;
+    --secondary-color: #2ecc71;
+    --background-color: #eee;
+    --text-color: #333;
+}
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+}
+h1{
+    text-align: center;
+    padding: 20px;
+    margin-top: 0 0 50px ;
+    background-color: white;
+}
+.guess-game{
+    text-align: center;
+    width: 1000px;
+    margin: 20px auto;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    .game-area{
+        .inputs{
+            >div{
+                margin-bottom: 20px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                span{
+                    font-size: 30px;
+                    margin-right: 15px;
+                    font-weight: bold;
+                }
+            }
+            .disabled-inputs{
+                opacity: 0.5;
+                pointer-events: none;
+                
+            }
+            input{
+                margin: 0 5px;
+                width: 60px;
+                height: 60px;
+                font-size: 60px;
+                text-align: center;
+                caret-color: var(--primary-color);
+                background-color: white;
+                border: none;
+                border-bottom: 3px solid rgb(62, 62, 62);
+                &.focus{
+                    outline-color: #ccc;
+                }
+                &.yes-in-place{
+                    background-color: #18ba89;
+                    border: #18ba89;
+                    color: white;
+                }
+                &.not-in-place{
+                    background-color: #f89e13;
+                    border: #f89e13;
+                    color: white;
+                }
+                &.wrong{
+                    background-color: #27303f;
+                    border: #27303f;
+                    color: white;
+                }
+            }
+        }
+        .control{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 500px;
+                margin: 30px auto;
+                gap: 10px;
+                .check{ 
+                    background-color: var(--primary-color);
+                    flex: 1;
+                }
+                .hint{
+                    background-color: var(--secondary-color);
+                    width: fit-content;
+                }
+                .reset{
+                    background-color: var(--text-color);
+                    width: fit-content;
+                }
+                button:disabled{
+                    background-color: black;
+                    opacity: 0.4;
+                    cursor: no-drop;
+                }
+                button{
+                    border: none;
+                    font-size: 25px;
+                    color: white;
+                    padding: 15px 20px;
+                    border-radius: 6px;
+                    cursor: pointer;
+                    font-weight: bold;
+                }
+            } 
+    }
+    .key-colors{
+        .key-color{
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            background-color: white;
+            margin-bottom: 10px;
+            .key{
+                width: 30px;
+                height: 30px;
+                border-radius: 50%;
+                margin-right: 15px;
+                &.in-place{
+                    background-color: #18ba89;
+                }
+                &.not-in-place{
+                    background-color: #f89e13;
+                }
+                &.wrong{
+                    background-color: #27303f;
+                }
+            }
+            .key-text{
+                font-size: 20px;
+                font-weight: bold;
+                color: var(--text-color);
+            }
+        }
+    }
+}
+.message{
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
+    span{
+        display: block;
+        font-size: 50px;
+        text-transform: capitalize;
+        font-weight: bold;
+        color: var(--primary-color);
+        margin-top: 10px;
+    }
+    p{
+        margin-top: 15px;
+    }
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    background-color: #333;
+    margin-top: 50px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    color: white;
+}
