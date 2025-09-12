@@ -15,7 +15,7 @@ body{
 h1{
     text-align: center;
     padding: 20px;
-    margin-top: 0 0 50px ;
+    margin: 0 0 50px ;
     background-color: white;
 }
 .guess-game{
@@ -164,4 +164,69 @@ footer{
     left: 0;
     width: 100%;
     color: white;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 1020px) {
+    .guess-game {
+        width: 90%;
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+    .guess-game .game-area {
+        width: 100%;
+    }
+    .guess-game .key-colors {
+        width: 100%;
+        max-width: 500px; /* Match control width for consistency */
+    }
+}
+
+@media (max-width: 767px) {
+    h1 {
+        font-size: 24px;
+        padding: 15px;
+        margin-bottom: 30px;
+    }
+    .guess-game .game-area .inputs > div {
+        gap: 5px;
+    }
+    .guess-game .game-area .inputs span {
+        font-size: 20px;
+        margin-right: 10px;
+    }
+    .guess-game .game-area .inputs input {
+        width: 45px;
+        height: 45px;
+        font-size: 35px;
+        margin: 0 2px;
+    }
+    .guess-game .game-area .control {
+        width: 100%;
+        gap: 5px;
+    }
+    .guess-game .game-area .control button {
+        font-size: 16px;
+        padding: 10px;
+    }
+    .message {
+        font-size: 22px;
+    }
+    .message span {
+        font-size: 35px;
+    }
+    footer {
+        position: static;
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .guess-game .game-area .control {
+        flex-direction: column;
+    }
+    .guess-game .game-area .control button {
+        width: 100%;
+    }
 }
